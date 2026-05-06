@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Welcome",
+    "subtitle": "A Quick Introduction",
+    "body": "This deck is served over HTTP — all assets are fetched dynamically.",
+    "background": "#0f172a",
+    "accent": "#38bdf8"
+  },
+  {
+    "id": 2,
+    "title": "Why HTTP Hosting?",
+    "subtitle": "",
+    "body": "Browsers block fetch(), ES modules, and Web Workers on file:// URLs. GitHub Pages gives us a proper origin.",
+    "background": "#1e1b4b",
+    "accent": "#a78bfa"
+  },
+  {
+    "id": 3,
+    "title": "Architecture",
+    "subtitle": "How This Deck Works",
+    "body": "index.html → loads theme.css + deck.js (ES module) → deck.js fetches slides.json → renders slides + fetches SVG icons.",
+    "background": "#042f2e",
+    "accent": "#2dd4bf"
+  },
+  {
+    "id": 4,
+    "title": "Dynamic Assets",
+    "subtitle": "Everything Is Fetched",
+    "body": "CSS theme, JS module, JSON data, SVG illustrations — all loaded over the network at runtime.",
+    "background": "#3b0764",
+    "accent": "#e879f9"
+  },
+  {
+    "id": 5,
+    "title": "Thank You!",
+    "subtitle": "Now go ship it 🚀",
+    "body": "Push to main, enable GitHub Pages, and visit your-username.github.io/luchen-deck",
+    "background": "#0c4a6e",
+    "accent": "#38bdf8"
+  }
+]

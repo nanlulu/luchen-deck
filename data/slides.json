@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Welcome",
+    "subtitle": "A Simple Presentation Deck",
+    "body": "Built with vanilla HTML, CSS & JS — hosted on GitHub Pages.",
+    "background": "#0f172a"
+  },
+  {
+    "title": "Why GitHub Pages?",
+    "subtitle": "",
+    "body": "Free static hosting straight from your repo. Supports custom domains, HTTPS, and deploys on every push.",
+    "background": "#1e293b"
+  },
+  {
+    "title": "How This Deck Works",
+    "subtitle": "",
+    "body": "Slide data is fetched from a JSON file via the Fetch API. Styles are loaded as a separate CSS file. Navigation logic lives in an ES module. None of this works over file:// — it needs an HTTP server.",
+    "background": "#0c4a6e"
+  },
+  {
+    "title": "Tech Stack",
+    "subtitle": "",
+    "body": "• Vanilla JS (ES Modules)\n• Fetch API for data loading\n• CSS custom properties for theming\n• Google Fonts loaded via <link>",
+    "background": "#164e63"
+  },
+  {
+    "title": "Thank You!",
+    "subtitle": "🎉",
+    "body": "This deck is live on GitHub Pages.\nNavigate with arrow keys or click the buttons below.",
+    "background": "#0f172a"
+  }
+]

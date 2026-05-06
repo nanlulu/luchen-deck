@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luchen Deck</title>
+
+  <!-- External CSS loaded over HTTP — won't work on file:// -->
+  <link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+  <div id="deck"></div>
+  <div id="progress"></div>
+  <nav id="nav"></nav>
+  <div id="hint">← → or swipe</div>
+
+  <!-- ES module — requires HTTP hosting -->
+  <script type="module">
+    import { init } from './deck.js';
+    init();
+  </script>
+</body>
+</html>
